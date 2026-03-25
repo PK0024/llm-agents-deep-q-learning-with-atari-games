@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+
+# Large training artifacts / model checkpoints
+*.h5
+*.pkl
